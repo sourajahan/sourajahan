@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/><stop offset="50%" stop-color="#1E1B4B"/><stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/><stop offset="50%" stop-color="#818CF8"/><stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="200" rx="16" fill="url(#bg)"/>
+  <rect x="0" y="0" width="900" height="5" rx="2" fill="url(#accent)"/>
+  <circle cx="820" cy="45" r="70" fill="#10B981" opacity="0.12"/>
+  <circle cx="80" cy="170" r="90" fill="#6366F1" opacity="0.14"/>
+  <text x="450" y="78" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="2">SOURA JAHAN</text>
+  <text x="450" y="114" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="18" font-weight="600" fill="#34D399">Full-Stack Engineer  •  Enterprise System Architect</text>
+  <text x="450" y="150" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" fill="#CBD5E1">"Code is cheap; architecture is expensive."</text>
+</svg>

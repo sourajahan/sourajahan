@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106">
+  <style>
+    .card { fill: #0F172A; stroke: #1E293B; stroke-width: 1.5; }
+    .tag { font: 700 10px -apple-system,Segoe UI,sans-serif; fill: #94A3B8; letter-spacing: 1px; }
+    .val { font: 800 22px -apple-system,Segoe UI,sans-serif; fill: #F8FAFC; }
+    .sub { font: 500 12px -apple-system,Segoe UI,sans-serif; fill: #CBD5E1; }
+  </style>
+  <g transform="translate(8,8)"><rect width="210" height="90" rx="12" class="card"/><rect width="210" height="4" rx="2" fill="#10B981"/><text x="16" y="28" class="tag">FLAGSHIP PLATFORM</text><text x="16" y="56" class="val">OmniChain v2.0</text><text x="16" y="76" class="sub">8 Production Modules</text></g>
+  <g transform="translate(232,8)"><rect width="210" height="90" rx="12" class="card"/><rect width="210" height="4" rx="2" fill="#6366F1"/><text x="16" y="28" class="tag">ARCHITECTURE</text><text x="16" y="56" class="val">137+ Blueprints</text><text x="16" y="76" class="sub">System Design &amp; Playbook</text></g>
+  <g transform="translate(456,8)"><rect width="210" height="90" rx="12" class="card"/><rect width="210" height="4" rx="2" fill="#F59E0B"/><text x="16" y="28" class="tag">DISTRIBUTED</text><text x="16" y="56" class="val">Kafka + Saga</text><text x="16" y="76" class="sub">DLQ, Rollback &amp; AI Search</text></g>
+  <g transform="translate(680,8)"><rect width="210" height="90" rx="12" class="card"/><rect width="210" height="4" rx="2" fill="#EC4899"/><text x="16" y="28" class="tag">CLOUD &amp; ENTERPRISE</text><text x="16" y="56" class="val">K8s · AWS · SAP</text><text x="16" y="76" class="sub">Multi-Region &amp; OTel</text></g>
+</svg>
